@@ -1,0 +1,33 @@
+.navbar__barcontent {
+  padding: 10px 20px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.navbar__logo {
+  width: 100%;
+  max-width: 200px;
+}
+
+.navbar__search-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.navbar__search {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #dbdbdb;
+  margin-right: 15px;
+}
+
+.navbar__icons img {
+  width: 25px;
+  margin-left: 10px;
+  cursor: pointer;
+} 
+
+

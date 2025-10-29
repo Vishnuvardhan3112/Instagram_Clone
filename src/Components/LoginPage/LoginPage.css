@@ -1,0 +1,210 @@
+/* .loginpage__main{
+    display: flex;
+}
+
+.loginpage__logo{
+    width: 175px;
+} */
+
+/* .loginpage__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.loginpage__image {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.loginpage__logo {
+  width: 175px;
+  border-radius: 4px;
+  margin-top: 12px;
+}
+
+.loginpage__rightcomponents{
+  height: 380px;
+  width: 350px;
+  border: 1px solid #DBDBDB;
+  margin: 25px;
+} */
+
+/* .loginpage__main {
+  display: flex;
+  flex-direction: row; 
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+}
+
+.loginpage__image {
+  max-width: 450px;
+  width: 100%;
+  border-radius: 8px;
+  margin: 25px;
+}
+
+.loginpage__logo {
+  width: 175px;
+  border-radius: 4px;
+  margin-top: 25px;
+}
+
+.loginpage__rightcomponent {
+  height: 380px;
+  width: 350px;
+  border: 1px solid #DBDBDB;
+  margin: 25px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+} */
+
+
+
+.body{
+  background-color: #fafafa;
+}
+
+.loginpage__main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 64px;
+  padding: 20px;
+}
+
+.loginpage__leftcomponent {
+  height: 394px;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #DBDBDB;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 450px;
+  background-color: white;
+}
+
+.loginpage__image {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+
+.loginpage__inputcontainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.loginpage__inputcontainer input {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+}
+
+.loginpage__inputcontainer button {
+  padding: 10px;
+  font-size: 14px;
+  background-color: #3897f0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.loginpage__rightcomponent {
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loginpage__logo {
+  width: 450px;
+  border-radius: 4px;
+}
+
+.loginpage__login{
+  margin-top: 25px;
+  
+}
+
+.loginpage__text{
+  width: 258px;
+  height: 36px;
+  margin: 5px;
+  border: 1px solid #DBDBDB;
+  background-color: #fafafa; 
+  padding-left: 10px;
+  border-radius: 5px;
+}
+
+.login__button{
+  width: 270px;
+  height: 36px;
+  border-radius: 5px;
+  font-weight: bold;
+  border: 1px solid;
+  margin-top: 5px;
+}
+
+.login__fb{
+  color: #395185;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.loginpage__signup{
+  margin-top: 30px;
+}
+
+.loginpage__option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.badgewrapper{
+   max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  justify-content: center;
+  overflow:hidden;
+}
+
+.loginpage_dwimg {
+  height: 45px;
+  width: 140px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  object-fit: contain;
+  margin-top: 5px;
+}
+
+.loginpage_dwimg:hover {
+  transform: scale(1.05);
+}
+
+.loginpage__downloadSection {
+  height: 105px;
+  width: 350px;
+  text-align: center;
+  margin-top: 40px;
+}
+

@@ -1,0 +1,16 @@
+.maincontent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.maincontent__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 600px; /* keeps feed narrow like Instagram */
+  width: 100%;
+}
